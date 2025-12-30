@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# Build outputs
+dist/
+build/
+*.log
+
+# Database
+*.sqlite
+*.db
+data/
+backend/data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.cache
+
+# Archives
+*.tar.gz
+*.zip
+*.dmg
+
+# Secrets (NEVER commit these)
+*.key
+*.pem
+*.p12
+*.crt
+*.cert
+config.local
+secrets/
+
+# Test/deployment scripts with sensitive data
+# Note: deploy-test.sh is kept but uses environment variables
+
